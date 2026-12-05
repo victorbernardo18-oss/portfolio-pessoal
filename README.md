@@ -2,6 +2,10 @@
 
 Página pessoal responsiva feita com HTML, CSS e JavaScript puro. O conteúdo está em português e os projetos visuais são exemplos demonstrativos.
 
+## Acesse o site
+
+[Ver portfólio online](https://victorbernardo18-oss.github.io/portfolio-pessoal/)
+
 ## Como visualizar
 
 Abra `index.html` no navegador. Não é necessário instalar dependências ou usar um servidor.
